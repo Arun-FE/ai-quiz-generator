@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-dotenv
+requests
+beautifulsoup4
+langchain-core
+langchain-community
+langchain-google-genai
+mysql-connector-python
+alembic  # optional if you want migrations
